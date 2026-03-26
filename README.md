@@ -1,7 +1,7 @@
 # LearnTrack — Student Course Management System
 
 A menu-driven Java console application for managing students, courses, and enrollments.  
-Built as part of the Airtribe Java OOP assignment.
+Built as part of the Airtribe Java OOP assignment - March 2026.
 
 ---
 
