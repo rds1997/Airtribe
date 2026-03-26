@@ -44,6 +44,7 @@ learntrack/
 ## How to Compile and Run
 
 ### Prerequisites
+
 - Java 17 or higher installed (`java --version` to verify)
 
 ### Step 1 — Compile
@@ -80,6 +81,7 @@ java -cp out com.airtribe.learntrack.Main
 ## Features
 
 ### Student Management
+
 - Add a new student (with or without email — constructor overloading)
 - View all students
 - Search by ID or name keyword
@@ -87,12 +89,14 @@ java -cp out com.airtribe.learntrack.Main
 - Deactivate / reactivate a student (soft delete)
 
 ### Course Management
+
 - Add a new course
 - View all courses
 - View course details by ID
 - Activate / deactivate a course
 
 ### Enrollment Management
+
 - Enroll an active student in an active course
 - View all enrollments for a student
 - View all enrollments for a course
